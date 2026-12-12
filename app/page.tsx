@@ -176,7 +176,7 @@ export default function Home() {
       <div className="hero-actions">
         <a className="button button-primary" href="#projects">  Explore my work <ArrowUpRight size={17} /></a>
         <a className="button button-ghost" href="#contact">Get in touch <Mail size={16} /></a>
-        <a  className="button button-ghost"  href="/files/Mennatullah-Ahmed-CV.pdf"  download="Mennatullah-Ahmed-CV.pdf">
+        <a  className="button button-ghost"  href="\files\Mennatullah_Ahmed_Full_Stack_Developer_CV.pdf"  download="Mennatullah-Ahmed-CV.pdf">
           <Download size={17} />
           Download CV
         </a>
