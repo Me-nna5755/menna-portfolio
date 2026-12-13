@@ -167,7 +167,7 @@ export default function Home() {
       </div>
       <p className="hero-kicker">HELLO, I&apos;M</p>
       <h1> Mennatullah <br /> <span>Ahmed.</span></h1>
-      <h2>Full-Stack Developer &amp; AI Automation Enthusiast</h2>
+      <h2>Software Engineer | Full-Stack, AI Integration & Automation </h2>
       <p className="hero-description">
         I build modern full-stack applications and integrate AI-powered
         solutions and workflow automation to create smarter, more efficient
